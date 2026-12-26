@@ -17,14 +17,8 @@ jobs:
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Setup Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.x"
-
-      - name: Write redirects
-        run: |
-          python scripts/write_redirects.py
+      - name: Check manifests
+        run: sh scripts/check_manifests.sh
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
