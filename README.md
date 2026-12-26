@@ -6,9 +6,9 @@ Static resource server for [Orbit Browser](https://github.com/safecircleia/orbit
 
 ## Layout
 
-Update manifests follow `updates/browser/<target_build>/<branch>/update.xml`, for example `updates/browser/Linux_x86_64-gcc3/release/update.xml`.
+Update manifests follow `updates/browser/<target_build>/<channel>/update.xml`, for example `updates/browser/Linux_x86_64-gcc3/beta/update.xml`.
 
-`scripts/write_redirects.py` copies the manifests of renamed branches (such as `beta` to `release`) so clients on old update URLs keep working. The `Pre-Deploy` workflow runs it on every push to `main` and publishes the result to GitHub Pages.
+The `Pre-Deploy` workflow publishes the repository to GitHub Pages on every push to `main`. The release workflow in the `orbit` repository writes the manifests.
 
 ## Install scripts
 

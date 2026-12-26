@@ -9,8 +9,8 @@ steps:
     commands:
       - "shellcheck -S error *.sh"
 
-  - name: redirects-and-xml
+  - name: manifests
     image: python:3.12-bookworm
     commands:
-      - "python scripts/write_redirects.py"
       - "python -c \"import pathlib,xml.dom.minidom as m; [m.parse(str(p)) for p in pathlib.Path('updates').rglob('*.xml')]\""
+      - "sh scripts/check_manifests.sh"
