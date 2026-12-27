@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <updates>
-  <update type="minor" displayVersion="0.2b" appVersion="0.2b" platformVersion="157.0" buildID="20261226195800">
-    <patch type="complete" URL="https://github.com/safecircleia/orbit/releases/download/beta/windows.mar" hashFunction="sha512" hashValue="a270c0494be4ced5fda7d093a326291c6cc66553e650dcdb1786b26d6c90491ee70d82831b2c82746dea2b4611ebfe6c03f5e6ca1e392ffeb0af20bcf7c1e848" size="108890685"/>
+  <update type="minor" displayVersion="0.2b" appVersion="0.2b" platformVersion="157.0" buildID="20261227042823">
+    <patch type="complete" URL="https://github.com/safecircleia/orbit/releases/download/beta/windows.mar" hashFunction="sha512" hashValue="7a3be5b5dfa5ef79ea0324d9ee0e8e46048f5f472c87489dce15d1d3f41fb4706c15a12241e2040824f1e4c9189db5223fe4250d09a468767ec06d3c47f90f24" size="108892249"/>
   </update>
 </updates>
