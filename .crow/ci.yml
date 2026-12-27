@@ -12,5 +12,5 @@ steps:
   - name: manifests
     image: python:3.12-bookworm
     commands:
-      - "python -c \"import pathlib,xml.dom.minidom as m; [m.parse(str(p)) for p in pathlib.Path('updates').rglob('*.xml')]\""
+      - "python -c \"import pathlib,xml.dom.minidom as m; [m.parse(str(p)) for d in ('updates', 'linux') for p in pathlib.Path(d).rglob('*.xml')]\""
       - "sh scripts/check_manifests.sh"
