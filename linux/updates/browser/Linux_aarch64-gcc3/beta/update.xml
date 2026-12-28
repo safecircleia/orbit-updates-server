@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <updates>
-  <update type="minor" displayVersion="0.2b" appVersion="0.2b" platformVersion="157.0" buildID="20261227042823">
-    <patch type="complete" URL="https://github.com/safecircleia/orbit/releases/download/beta/linux-aarch64.mar" hashFunction="sha512" hashValue="a5aa2b79c106d2b22cbd843667d2dea2368582e861e2a658b1cad0509b85244d1642b3119d417e7bb00ced30110d7066f274e849bdf4f0611065258c39972de6" size="84461997"/>
+  <update type="minor" displayVersion="0.2b" appVersion="0.2b" platformVersion="157.0" buildID="20261227205149">
+    <patch type="complete" URL="https://github.com/safecircleia/orbit/releases/download/beta/linux-aarch64.mar" hashFunction="sha512" hashValue="69149e3191fab4de65ee7ffa4da2bf6ddb9dec1c001ad5fe53b5916b822090186f7f996a6d3af5a06a5089fecf2ed210248dc62df5bbb6b423117884922f4802" size="84458849"/>
   </update>
 </updates>
